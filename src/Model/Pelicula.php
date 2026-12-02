@@ -54,6 +54,18 @@ public function calcularPromedio(): float
     return array_sum($this->calificacionUsuarios) / $total;
 }
 
+public function esRecomendada(): bool
+{
+    return $this->calcularPromedio() >= 4;
+}
+
+public function minutosAHoras(): string
+{
+    $horas = intdiv($this->duracionMinutos, 60);
+    $minutos = $this->duracionMinutos % 60;
+    return "{$horas}h {$minutos}m";
+}
+
 public function obtenerInfo(): array
 {
     return [
@@ -61,7 +73,9 @@ public function obtenerInfo(): array
         'genero' => $this->genero,
         'duracionMinutos' => $this->duracionMinutos,
         'edadParaVer' => $this->edadParaVer,
-        'promedio' => round($this->calcularPromedio(), 2)
+        'promedio' => round($this->calcularPromedio(), 2),
+        'recomendada' => $this->esRecomendada(),
+        'duracion' => $this->minutosAHoras()
     ];
 }
 }

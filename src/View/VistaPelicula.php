@@ -12,8 +12,14 @@ class VistaPelicula
             echo "Título: {$p['titulo']}<br>";
             echo "Género: {$p['genero']}<br>";
             echo "Duración: {$p['duracionMinutos']} min<br>";
+            echo "Duración en horas: {$p['duracion']}<br>";
             echo "Edad: {$p['edadParaVer']}<br>";
-            echo "Promedio: {$p['promedio']}<br><hr>";
+            echo "Promedio: {$p['promedio']}<br>";
+            if ($p['recomendada']) {
+                echo "<strong>Recomendada</strong><br><hr>";
+            } else {
+                echo "<hr>";
+            }
         }
     }
 }
