@@ -4,6 +4,8 @@ Este codigo tiene como fin registrar manualmente las peliculas dentro del sistem
 
 ## Estrcutura del Proyecto 
 Este proyecto utiliza el modelo Vista-Controlador explicado de la siguiente manera:
+
+
 **Controller**:Esta parte contiene el controlador del proyecto , su funcion es crear peliculas manualmente ejecutar funciones de agregacion de calificacion y finalmente mandar las peliculas a un array para por medio de un FOR EACH imprimirla.
 
 
